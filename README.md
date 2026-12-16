@@ -1,3 +1,11 @@
+---
+title: Decoy Authentication System
+emoji: 🔐
+colorFrom: blue
+colorTo: green
+sdk: docker
+pinned: false
+---
 # Decoy Authentication System
 
 A Honeyword-Based Decoy Authentication System developed as an MSc research project.

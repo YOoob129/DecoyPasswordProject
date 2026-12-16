@@ -1,8 +1,13 @@
 import sqlite3
+import os
 from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parents[2]
-HONEY_DB_PATH = BASE_DIR / "data" / "honeychecker.db"
+
+DATA_DIR = Path(os.getenv("DATA_DIR", str(BASE_DIR / "data")))
+DATA_DIR.mkdir(parents=True, exist_ok=True)
+
+HONEY_DB_PATH = DATA_DIR / "honeychecker.db"
 
 
 def get_honeychecker_connection():

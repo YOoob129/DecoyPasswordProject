@@ -1,6 +1,10 @@
 
 import sqlite3
 
+from src.auth.database import get_connection, initialize_database
+from src.honeychecker.database import initialize_honeychecker_database
+import sqlite3
+
 from src.auth.database import get_connection
 from src.auth.password_security import verify_password
 from src.honeywords.generator import generate_decoys
@@ -14,6 +18,12 @@ from src.honeychecker.client import (
     check_index_remotely
 )
 
+
+def initialize_system():
+    """Initialize all databases and authentication tables."""
+    initialize_database()
+    initialize_honeychecker_database()
+    initialize_honeyword_tables()
 
 def initialize_system():
     """Initialize the authentication-side database tables."""

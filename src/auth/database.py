@@ -5,7 +5,12 @@ from pathlib import Path
 # Project root directory
 BASE_DIR = Path(__file__).resolve().parents[2]
 
+import os
+
 # Database location
+DATA_DIR = Path(os.getenv("DATA_DIR", str(BASE_DIR / "data")))
+DATA_DIR.mkdir(parents=True, exist_ok=True)
+
 DB_PATH = BASE_DIR / "data" / "users.db"
 
 
