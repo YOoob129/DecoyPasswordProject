@@ -1,0 +1,6 @@
+total_candidates,trials,detected_attacks,attacker_successes,detection_probability,attacker_success_rate,theoretical_detection_probability
+3,1000,664,336,0.664,0.336,0.6666666666666666
+5,1000,798,202,0.798,0.202,0.8
+7,1000,877,123,0.877,0.123,0.8571428571428571
+10,1000,888,112,0.888,0.112,0.9
+15,1000,930,70,0.93,0.07,0.9333333333333333

@@ -1,0 +1,6 @@
+argon2-cffi
+streamlit
+pandas
+matplotlib
+pytest
+python-dotenv
