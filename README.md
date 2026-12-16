@@ -3,7 +3,7 @@ title: Decoy Authentication System
 emoji: 🔐
 colorFrom: blue
 colorTo: green
-sdk: docker
+sdk: gradio
 pinned: false
 ---
 # Decoy Authentication System

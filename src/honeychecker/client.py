@@ -9,7 +9,7 @@ HONEY_CHECKER_URL = os.getenv(
     "HONEY_CHECKER_URL",
     "http://127.0.0.1:8000"
 ).rstrip("/")
-HONEY_CHECKER_URL = "http://127.0.0.1:8000"
+
 API_KEY = os.getenv("HONEY_CHECKER_API_KEY")
 
 if not API_KEY:

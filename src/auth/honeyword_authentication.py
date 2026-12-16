@@ -25,9 +25,6 @@ def initialize_system():
     initialize_honeychecker_database()
     initialize_honeyword_tables()
 
-def initialize_system():
-    """Initialize the authentication-side database tables."""
-    initialize_honeyword_tables()
 
 
 def register_honeyword_user(

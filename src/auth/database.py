@@ -11,7 +11,7 @@ import os
 DATA_DIR = Path(os.getenv("DATA_DIR", str(BASE_DIR / "data")))
 DATA_DIR.mkdir(parents=True, exist_ok=True)
 
-DB_PATH = BASE_DIR / "data" / "users.db"
+DB_PATH = DATA_DIR / "users.db"
 
 
 def get_connection():
